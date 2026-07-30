@@ -12,12 +12,15 @@ I am a PhD student at UC Berkeley, fortunate to be advised by [John Wright](http
 
 Papers
 ------
+- [The Keyl-Werner algorithm is not optimal for spectrum estimation](https://arxiv.org/abs/2607.27117)
+  <br>Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
+  <br>FOCS 2026
 - [Nonasymptotic bounds for quantum purity amplification](https://arxiv.org/abs/2605.27262v1)
   <br>Thilo Scharnhorst, Jack Spilecki, John Wright
   <br>Manuscript
 - [Mixed state tomography reduces to pure state tomography](https://arxiv.org/abs/2511.15806)
   <br>Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
-  <br>Manuscript
+  <br>FOCS 2026
 - [Optimal lower bounds for quantum state tomography](https://arxiv.org/abs/2510.07699)
   <br>Thilo Scharnhorst, Jack Spilecki, John Wright
   <br>QIP 2026
