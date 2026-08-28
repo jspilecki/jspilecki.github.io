@@ -8,14 +8,17 @@ redirect_from:
 ---
 
 
-I am a PhD student at UC Berkeley, fortunate to be advised by [John Wright](https://people.eecs.berkeley.edu/~jswright/), and broadly interested in quantum information and computation. Before Berkeley, I studied physics and mathematics at MIT.
+I am an Australian-American PhD student at UC Berkeley, fortunate to be advised by [John Wright](https://people.eecs.berkeley.edu/~jswright/), and broadly interested in quantum information and computation. Recently, I've been working on quantum learning theory, and related topics. I studied physics and mathematics as an undergraduate at MIT. 
 
 Papers
 ------
+- [Optimal cloning of mixed states](https://arxiv.org/abs/2608.27298)
+  <br>Marco Fanizza, Dmitry Grinko, Thilo Scharnhorst, Jack Spilecki
+  <br>Manuscript
 - [The Keyl-Werner algorithm is not optimal for spectrum estimation](https://arxiv.org/abs/2607.27117)
   <br>Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
   <br>FOCS 2026
-- [Nonasymptotic bounds for quantum purity amplification](https://arxiv.org/abs/2605.27262v1)
+- [Nonasymptotic bounds for quantum purity amplification](https://arxiv.org/abs/2605.27262)
   <br>Thilo Scharnhorst, Jack Spilecki, John Wright
   <br>Manuscript
 - [Mixed state tomography reduces to pure state tomography](https://arxiv.org/abs/2511.15806)
