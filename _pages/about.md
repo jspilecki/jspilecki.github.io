@@ -12,18 +12,21 @@ I am an Australian-American PhD student at UC Berkeley, fortunate to be advised 
 
 Papers
 ------
+- [Optimal cloning of mixed states](https://arxiv.org/abs/2610.06781)
+  <br>Sabee Grewal, Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
+  <br>QIP 2027
 - [Optimal cloning of mixed states](https://arxiv.org/abs/2608.27298)
   <br>Marco Fanizza, Dmitry Grinko, Thilo Scharnhorst, Jack Spilecki
-  <br>Manuscript
+  <br>QIP 2027
 - [The Keyl-Werner algorithm is not optimal for spectrum estimation](https://arxiv.org/abs/2607.27117)
   <br>Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
-  <br>FOCS 2026
+  <br>FOCS 2026, QIP 2027
 - [Nonasymptotic bounds for quantum purity amplification](https://arxiv.org/abs/2605.27262)
   <br>Thilo Scharnhorst, Jack Spilecki, John Wright
-  <br>Manuscript
 - [Mixed state tomography reduces to pure state tomography](https://arxiv.org/abs/2511.15806)
   <br>Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
-  <br>FOCS 2026
+  <br>FOCS 2026, QIP 2027
+  <br>Short plenary at QIP 2027
 - [Optimal lower bounds for quantum state tomography](https://arxiv.org/abs/2510.07699)
   <br>Thilo Scharnhorst, Jack Spilecki, John Wright
   <br>QIP 2026
