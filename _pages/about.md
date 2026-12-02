@@ -12,7 +12,7 @@ I am an Australian-American PhD student at UC Berkeley, fortunate to be advised 
 
 Papers
 ------
-- [Optimal cloning of mixed states](https://arxiv.org/abs/2610.06781)
+- [Pretty good shadow tomography](https://arxiv.org/abs/2610.06781)
   <br>Sabee Grewal, Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
   <br>QIP 2027
 - [Optimal cloning of mixed states](https://arxiv.org/abs/2608.27298)
