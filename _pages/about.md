@@ -26,7 +26,7 @@ Papers
 - [Mixed state tomography reduces to pure state tomography](https://arxiv.org/abs/2511.15806)
   <br>Angelos Pelecanos, Jack Spilecki, Ewin Tang, John Wright
   <br>FOCS 2026, QIP 2027
-  <br>Short plenary at QIP 2027
+  <br>Plenary at QIP 2027
 - [Optimal lower bounds for quantum state tomography](https://arxiv.org/abs/2510.07699)
   <br>Thilo Scharnhorst, Jack Spilecki, John Wright
   <br>QIP 2026
